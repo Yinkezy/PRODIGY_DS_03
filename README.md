@@ -1,6 +1,8 @@
 # PRODIGY_DS_03
 📊 Task 3 of my #ProdigyInfoTech Data Science Internship 📊  In this task, I built a Decision Tree Classifier using R programming to predict whether a customer would purchase a product or service based on demographic and behavioral data. The dataset consisted of User ID, Gender, Age, Estimated Salary, and Purchased
+
 Purchased (binary: 0 = Not Purchased, 1 = Purchased).
+
 🔎 Key Findings from the Decision Tree:
 	•	Strongest predictor: Age (main splitting variable).
 	•	Secondary predictor: Estimated Salary (relevant for younger customers).
